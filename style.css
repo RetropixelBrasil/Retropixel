@@ -1084,3 +1084,12 @@ main .novidades .novidades-lista li strong {
         max-width: 100%;
     }
 }
+
+/* Corrigir alinhamento do conteúdo da página inicial */
+
+main .inicio-conteudo p {
+    text-align: left;
+    margin-left: 0;
+    padding-left: 0;
+    text-indent: 0;
+}
