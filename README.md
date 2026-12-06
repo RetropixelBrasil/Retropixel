@@ -1,18 +1,22 @@
 # Retropixel™
 
 **"Se é retrô, é Retropixel™."**  
-Site oficial da empresa **Retropixel™**, criada por Guilherme Albuquerque — um tributo à era dourada da tecnologia com estilo, cor e nostalgia!
+Site oficial da empresa **Retropixel™**, fundada por Guilherme Albuquerque — um tributo à era dourada da tecnologia com estilo, cor e nostalgia!
 
 ---
 
-## 🖥️ Sobre o projeto
+## 🖥️ Sobre a empresa
 
-Retropixel™ é uma pequena empresa de tecnologia retrô-analógica que faz aplicativos, sistemas, sites e outros. Tudo de uma maneira retrô que você vai adorar! 💾 Aqui neste site você encontra 🌐:
+Retropixel™ é uma empresa brasileira de tecnologia retrô-analógica que faz aplicativos, websites e sistemas operacionais. Também oferecemos serviços como criação de sites, wallpapers retrô, entre outros. Aqui neste site você encontra:
 
 - Interface retrô com fonte Courier New
 - Navegação simples e vibrante
 - Loja com produtos físicos e digitais
 - Contato direto via e-mail
+
+A empresa foi fundada em 10 de Outubro de 2025 com o objetivo de criar softwares úteis que replicam os antigos aplicativos e websites dos
+anos 2000. Nós acreditamos que se continuarmos fazendo isso e mais pessoas usarem o que criamos, o mundo pode se tornar um pouco mais
+como ele era antes da IA, nuvem, coleta de dados e outras coisas que as grandes empresas tentam coletar de seus usuários.
 
 ---
 
@@ -32,8 +36,8 @@ Retropixel™ é uma pequena empresa de tecnologia retrô-analógica que faz apl
 
 ## 📬 Contato
 
-Para dúvidas, sugestões ou colaborações, envie um e-mail para:  
-**📧 Retropixel.10@hotmail.com**
+Para dúvidas, sugestões ou colaborações, clique aqui:
+**[Fale com a Retropixel™](https://retropixelbrasil.github.io/Retropixel/Contato.html)**
 
 ---
 
