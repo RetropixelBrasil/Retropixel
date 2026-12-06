@@ -967,26 +967,49 @@ color:white;
     }
 }
 
+/* ==============================
+   LAYOUT DA PÁGINA INICIAL
+============================== */
 
+main .inicio-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+main .inicio-conteudo {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+
+main .inicio-conteudo h2 {
+    text-align: left;
+}
 
 /* ==============================
-   NOVIDADES - RETROPIXEL
+   SIDEBAR DE NOVIDADES
 ============================== */
 
 main .novidades {
     display: block;
-    width: 100%;
-    max-width: 600px;
+    flex: 0 0 260px;
+    width: 260px;
     box-sizing: border-box;
-    margin: 25px auto;
+    margin: 0;
     padding: 12px;
 
     background-color: #eeeeee;
     border: 2px solid;
     border-color: #ffffff #808080 #808080 #ffffff;
-
     box-shadow: 2px 2px 0 #aaaaaa;
+
     text-align: left;
+    font-family: "Courier New", monospace;
 }
 
 main .novidades .novidades-titulo {
@@ -1009,15 +1032,13 @@ main .novidades .novidades-titulo h3 {
     display: block;
     margin: 0;
     padding: 0;
-
     color: #0066cc;
-    font-family: Arial, sans-serif;
+    font-family: "Courier New", monospace;
     font-size: 20px;
     font-weight: bold;
 }
 
 main .novidades hr {
-    display: block;
     margin: 10px 0;
     border: 0;
     border-top: 1px solid #999999;
@@ -1034,14 +1055,32 @@ main .novidades .novidades-lista li {
     display: block;
     margin: 0;
     padding: 5px 0;
-
     color: #222222;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
     line-height: 1.5;
     overflow-wrap: anywhere;
 }
 
 main .novidades .novidades-lista li strong {
     color: #0055aa;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+    main .inicio-layout {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    main .inicio-conteudo {
+        width: 100%;
+    }
+
+    main .novidades {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+    }
 }
