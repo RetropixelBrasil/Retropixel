@@ -966,3 +966,53 @@ color:white;
         max-width: 350px;
     }
 }
+
+/* =========================
+   CAIXA DE NOVIDADES
+========================= */
+
+.novidades {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 12px;
+
+  background: #f0f0f0;
+  border: 2px solid;
+  border-color: #ffffff #888888 #888888 #ffffff;
+
+  box-shadow: 2px 2px 0 #aaaaaa;
+  text-align: left;
+}
+
+.novidades-titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.novidades-icone {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.novidades-titulo h3 {
+  margin: 0;
+  color: #0066cc;
+  font-size: 20px;
+}
+
+.novidades-lista {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+.novidades-lista li {
+  padding: 5px 0;
+  color: #222222;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
