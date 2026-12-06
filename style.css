@@ -967,52 +967,81 @@ color:white;
     }
 }
 
-/* =========================
-   CAIXA DE NOVIDADES
-========================= */
 
-.novidades {
-  max-width: 600px;
-  margin: 25px auto;
-  padding: 12px;
 
-  background: #f0f0f0;
-  border: 2px solid;
-  border-color: #ffffff #888888 #888888 #ffffff;
+/* ==============================
+   NOVIDADES - RETROPIXEL
+============================== */
 
-  box-shadow: 2px 2px 0 #aaaaaa;
-  text-align: left;
+main .novidades {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+    margin: 25px auto;
+    padding: 12px;
+
+    background-color: #eeeeee;
+    border: 2px solid;
+    border-color: #ffffff #808080 #808080 #ffffff;
+
+    box-shadow: 2px 2px 0 #aaaaaa;
+    text-align: left;
 }
 
-.novidades-titulo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 8px;
+main .novidades .novidades-titulo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
 }
 
-.novidades-icone {
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
+main .novidades .novidades-icone {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    margin: 0;
 }
 
-.novidades-titulo h3 {
-  margin: 0;
-  color: #0066cc;
-  font-size: 20px;
+main .novidades .novidades-titulo h3 {
+    display: block;
+    margin: 0;
+    padding: 0;
+
+    color: #0066cc;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
 }
 
-.novidades-lista {
-  list-style: none;
-  padding: 0;
-  margin: 10px 0 0;
+main .novidades hr {
+    display: block;
+    margin: 10px 0;
+    border: 0;
+    border-top: 1px solid #999999;
 }
 
-.novidades-lista li {
-  padding: 5px 0;
-  color: #222222;
-  font-size: 14px;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
+main .novidades .novidades-lista {
+    display: block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+main .novidades .novidades-lista li {
+    display: block;
+    margin: 0;
+    padding: 5px 0;
+
+    color: #222222;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+main .novidades .novidades-lista li strong {
+    color: #0055aa;
 }
