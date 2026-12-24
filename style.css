@@ -1444,3 +1444,78 @@ body.tema-natal footer a {
     }
 
 }
+
+
+/* =========================================
+   PÁGINA ESPECIAL DE NATAL
+========================================= */
+
+.pagina-natal {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.natal-banner {
+    padding: 35px 20px;
+    margin-bottom: 25px;
+    color: white;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #b50000,
+        #e52b2b,
+        #9c0000
+    );
+    border: 4px ridge #ffd700;
+    box-shadow: 0 0 15px rgba(180, 0, 0, 0.4);
+}
+
+.natal-banner h2 {
+    font-size: 36px;
+    margin: 0 0 12px;
+}
+
+.natal-banner h3 {
+    font-size: 25px;
+    margin: 0 0 15px;
+}
+
+.natal-banner p {
+    color: white;
+}
+
+.natal-mensagem {
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 3px ridge #168b35;
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.15);
+}
+
+.natal-final {
+    margin: 30px 0 10px;
+    padding: 20px;
+    background: rgba(255, 235, 180, 0.85);
+    border: 3px ridge #c90000;
+}
+
+.natal-assinatura {
+    font-weight: bold;
+    color: #a00000;
+}
+
+@media (max-width: 600px) {
+    .pagina-natal {
+        padding: 10px;
+    }
+
+    .natal-banner h2 {
+        font-size: 27px;
+    }
+
+    .natal-banner h3 {
+        font-size: 21px;
+    }
+}
