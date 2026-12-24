@@ -92,6 +92,74 @@
 
       <hr>
 
+      
+<!-- MINIGAME: MONTE A ÁRVORE DE NATAL -->
+<div class="montar-arvore">
+
+  <h2>🎄 Monte a Árvore de Natal!</h2>
+
+  <p>
+    Sua árvore está sem decoração! Escolha os enfeites
+    abaixo e coloque-os nos espaços disponíveis.
+  </p>
+
+  <div class="arvore-painel">
+
+    <div class="arvore-area" id="arvoreArea">
+
+      <div class="arvore-estrela">⭐</div>
+
+      <div class="arvore-camada camada-1"></div>
+      <div class="arvore-camada camada-2"></div>
+      <div class="arvore-camada camada-3"></div>
+
+      <div class="arvore-tronco"></div>
+
+      <button class="espaco-enfeite" data-slot="0" aria-label="Espaço 1"></button>
+      <button class="espaco-enfeite" data-slot="1" aria-label="Espaço 2"></button>
+      <button class="espaco-enfeite" data-slot="2" aria-label="Espaço 3"></button>
+      <button class="espaco-enfeite" data-slot="3" aria-label="Espaço 4"></button>
+      <button class="espaco-enfeite" data-slot="4" aria-label="Espaço 5"></button>
+      <button class="espaco-enfeite" data-slot="5" aria-label="Espaço 6"></button>
+      <button class="espaco-enfeite" data-slot="6" aria-label="Espaço 7"></button>
+
+    </div>
+
+  </div>
+
+  <div class="arvore-status">
+    <span>🎁 Enfeites colocados: <strong id="enfeitesColocados">0/7</strong></span>
+    <span>⏱️ Tempo: <strong id="tempoArvore">00:00</strong></span>
+  </div>
+
+  <h3>Escolha seus enfeites:</h3>
+
+  <div class="bandeja-enfeites" id="bandejaEnfeites">
+
+    <button class="enfeite" data-enfeite="🔴" type="button">🔴</button>
+    <button class="enfeite" data-enfeite="🟡" type="button">🟡</button>
+    <button class="enfeite" data-enfeite="🔵" type="button">🔵</button>
+    <button class="enfeite" data-enfeite="🟢" type="button">🟢</button>
+    <button class="enfeite" data-enfeite="🎀" type="button">🎀</button>
+    <button class="enfeite" data-enfeite="❄️" type="button">❄️</button>
+    <button class="enfeite" data-enfeite="🎁" type="button">🎁</button>
+
+  </div>
+
+  <p id="instrucaoArvore">
+    Clique em um enfeite e depois em um espaço da árvore.
+  </p>
+
+  <button id="reiniciarArvore" class="botao-arvore" type="button">
+    🔄 Reiniciar árvore
+  </button>
+
+  <p id="resultadoArvore" aria-live="polite"></p>
+
+</div>
+
+      <hr>
+
       <div class="natal-final">
         <h2>Boas festas!</h2>
 
@@ -125,6 +193,118 @@
     </footer>
 
   </main>
+
+<script>
+const enfeites = document.querySelectorAll(".enfeite");
+const espacos = document.querySelectorAll(".espaco-enfeite");
+
+const contador = document.getElementById("enfeitesColocados");
+const tempoTexto = document.getElementById("tempoArvore");
+const instrucao = document.getElementById("instrucaoArvore");
+const resultado = document.getElementById("resultadoArvore");
+const reiniciar = document.getElementById("reiniciarArvore");
+
+let selecionado = null;
+let colocados = 0;
+let segundos = 0;
+let intervalo = null;
+let iniciado = false;
+let finalizado = false;
+
+function atualizarTempo() {
+    segundos++;
+
+    const minutos = String(Math.floor(segundos / 60)).padStart(2, "0");
+    const resto = String(segundos % 60).padStart(2, "0");
+
+    tempoTexto.textContent = `${minutos}:${resto}`;
+}
+
+function selecionarEnfeite(botao) {
+    if (finalizado || botao.disabled) return;
+
+    if (!iniciado) {
+        iniciado = true;
+        intervalo = setInterval(atualizarTempo, 1000);
+    }
+
+    enfeites.forEach(item => item.classList.remove("selecionado"));
+
+    selecionado = botao;
+    selecionado.classList.add("selecionado");
+
+    instrucao.textContent =
+        `Agora escolha um espaço para colocar ${botao.dataset.enfeite}`;
+}
+
+enfeites.forEach(botao => {
+    botao.addEventListener("click", () => {
+        selecionarEnfeite(botao);
+    });
+});
+
+espacos.forEach(espaco => {
+    espaco.addEventListener("click", () => {
+        if (!selecionado || espaco.classList.contains("ocupado") || finalizado) {
+            return;
+        }
+
+        espaco.textContent = selecionado.dataset.enfeite;
+        espaco.classList.add("ocupado");
+
+        selecionado.disabled = true;
+        selecionado.classList.remove("selecionado");
+
+        selecionado = null;
+        colocados++;
+
+        contador.textContent = `${colocados}/7`;
+        instrucao.textContent = "Muito bem! Escolha outro enfeite.";
+
+        if (colocados === 7) {
+            finalizarJogo();
+        }
+    });
+});
+
+function finalizarJogo() {
+    finalizado = true;
+    clearInterval(intervalo);
+
+    resultado.textContent =
+        `🎉 Parabéns! Sua árvore está pronta! Você terminou em ${tempoTexto.textContent}!`;
+
+    instrucao.textContent = "Feliz Natal! 🎄";
+}
+
+reiniciar.addEventListener("click", () => {
+    clearInterval(intervalo);
+
+    colocados = 0;
+    segundos = 0;
+    selecionado = null;
+    iniciado = false;
+    finalizado = false;
+
+    contador.textContent = "0/7";
+    tempoTexto.textContent = "00:00";
+
+    resultado.textContent = "";
+    instrucao.textContent =
+        "Clique em um enfeite e depois em um espaço da árvore.";
+
+    enfeites.forEach(botao => {
+        botao.disabled = false;
+        botao.classList.remove("selecionado");
+    });
+
+    espacos.forEach(espaco => {
+        espaco.textContent = "";
+        espaco.classList.remove("ocupado");
+    });
+});
+
+</script>
 
 </body>
 </html>
