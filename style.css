@@ -1095,93 +1095,157 @@ main .inicio-conteudo p {
 }
 
 
+/* =========================================
+   RETROPIXEL™ — DECORAÇÃO NATALINA COMPLETA
+   NATAL 2026
+========================================= */
 
-/* =================================
-   NEVE NATALINA — RETROPIXEL™
-================================= */
+body.tema-natal {
+    background-color: #f5f5f5;
+}
 
-.neve-natal {
+/* Cabeçalho */
+
+body.tema-natal header {
+    background: linear-gradient(
+        135deg,
+        #a80000,
+        #e32636,
+        #a80000
+    );
+
+    border-bottom: 5px solid #d6b44a;
+}
+
+/* Logo */
+
+body.tema-natal .logo {
+    object-fit: contain;
+}
+
+/* Navegação */
+
+body.tema-natal nav {
+    background: linear-gradient(
+        180deg,
+        #159447,
+        #006b2c
+    );
+
+    border-bottom: 5px solid #d6b44a;
+}
+
+body.tema-natal nav a {
+    background: #fffdf3;
+    color: #a00000;
+    border: 3px solid #b7a15a;
+    box-shadow: 3px 3px #004d20;
+}
+
+body.tema-natal nav a:hover {
+    background: #ffe6a0;
+    border-color: #ffcc33;
+    color: #a00000;
+}
+
+body.tema-natal .natal-luzes {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 32px;
+
+    background-image: url("Assets/pisca-pisca.gif");
+    background-repeat: repeat-x;
+    background-position: center;
+    background-size: auto 32px;
+
+    z-index: 2;
+}
+
+body.tema-natal .neve-natal {
     position: fixed;
     inset: 0;
+
     width: 100%;
     height: 100%;
+
     overflow: hidden;
     pointer-events: none;
     z-index: 9999;
 }
 
-.neve-natal img {
+body.tema-natal .neve-natal img {
     position: absolute;
     top: -60px;
+
     width: 28px;
     height: 28px;
+
     object-fit: contain;
 
-    animation: queda-neve linear infinite;
+    animation: natal-queda linear infinite;
 }
 
-/* Posições e velocidades diferentes */
-
-.neve-natal img:nth-child(1) {
+body.tema-natal .neve-natal img:nth-child(1) {
     left: 5%;
     animation-duration: 9s;
 }
 
-.neve-natal img:nth-child(2) {
+body.tema-natal .neve-natal img:nth-child(2) {
     left: 15%;
     animation-duration: 13s;
     animation-delay: 2s;
 }
 
-.neve-natal img:nth-child(3) {
+body.tema-natal .neve-natal img:nth-child(3) {
     left: 27%;
     animation-duration: 11s;
     animation-delay: 4s;
 }
 
-.neve-natal img:nth-child(4) {
+body.tema-natal .neve-natal img:nth-child(4) {
     left: 38%;
     animation-duration: 15s;
     animation-delay: 1s;
 }
 
-.neve-natal img:nth-child(5) {
+body.tema-natal .neve-natal img:nth-child(5) {
     left: 49%;
     animation-duration: 10s;
     animation-delay: 3s;
 }
 
-.neve-natal img:nth-child(6) {
+body.tema-natal .neve-natal img:nth-child(6) {
     left: 61%;
     animation-duration: 14s;
     animation-delay: 5s;
 }
 
-.neve-natal img:nth-child(7) {
+body.tema-natal .neve-natal img:nth-child(7) {
     left: 72%;
     animation-duration: 12s;
     animation-delay: 2s;
 }
 
-.neve-natal img:nth-child(8) {
+body.tema-natal .neve-natal img:nth-child(8) {
     left: 82%;
     animation-duration: 16s;
     animation-delay: 4s;
 }
 
-.neve-natal img:nth-child(9) {
+body.tema-natal .neve-natal img:nth-child(9) {
     left: 91%;
     animation-duration: 11s;
     animation-delay: 6s;
 }
 
-.neve-natal img:nth-child(10) {
+body.tema-natal .neve-natal img:nth-child(10) {
     left: 97%;
     animation-duration: 14s;
     animation-delay: 1s;
 }
 
-@keyframes queda-neve {
+@keyframes natal-queda {
     from {
         transform: translateY(-60px);
     }
@@ -1191,30 +1255,72 @@ main .inicio-conteudo p {
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .neve-natal {
-        display: none;
-    }
+body.tema-natal main {
+    background-color: #fffdf8;
+    border-top: 3px solid #d6b44a;
 }
 
+body.tema-natal main h2,
+body.tema-natal main h3 {
+    color: #b00000;
+}
 
-/* =================================
-   CONVITE DE NATAL
-================================= */
+body.tema-natal main p {
+    color: #333333;
+}
+
+body.tema-natal main a {
+    color: #087a35;
+}
+
+body.tema-natal main a:hover {
+    color: #b00000;
+}
+
+body.tema-natal main hr {
+    border: 0;
+    border-top: 2px solid #d6b44a;
+}
+
+body.tema-natal .novidades {
+    background: linear-gradient(
+        135deg,
+        #fffdf3,
+        #e8f8e9
+    );
+
+    border: 2px solid;
+    border-color: #ffffff #777777 #777777 #ffffff;
+
+    box-shadow: 3px 3px 0 #b00000;
+}
+
+body.tema-natal .novidades .novidades-titulo h3 {
+    color: #b00000;
+}
+
+body.tema-natal .novidades-lista li strong {
+    color: #087a35;
+}
 
 body.tema-natal .natal-convite {
     display: flex;
     align-items: center;
     justify-content: center;
+
     gap: 18px;
+
     max-width: 650px;
     margin: 30px auto;
     padding: 15px;
 }
 
 body.tema-natal .natal-new {
+    display: block;
+
     width: 110px;
     height: 110px;
+
     object-fit: contain;
     flex-shrink: 0;
 }
@@ -1229,18 +1335,22 @@ body.tema-natal .natal-convite-conteudo p {
     margin: 0 0 15px;
 }
 
-/* Botão quadriculado */
-
 body.tema-natal .botao-natal {
     display: inline-block;
+    position: relative;
+
     padding: 16px 25px;
+
     color: #ffffff;
     font-family: "Courier New", monospace;
     font-weight: bold;
     font-size: 18px;
+
     text-decoration: none;
+    text-align: center;
 
     background-color: #b00000;
+
     background-image:
         conic-gradient(
             #b00000 25%,
@@ -1248,34 +1358,67 @@ body.tema-natal .botao-natal {
             #b00000 0% 75%,
             #087a35 0
         );
+
     background-size: 24px 24px;
 
     border: 3px solid;
     border-color: #ffffff #555555 #555555 #ffffff;
+
     box-shadow: 3px 3px 0 #888888;
 
     animation: natal-xadrez 1s linear infinite;
-    transition: transform 0.12s, box-shadow 0.12s;
+
+    transition:
+        transform 0.12s ease,
+        box-shadow 0.12s ease;
 }
 
 @keyframes natal-xadrez {
-    from { background-position: 0 0; }
-    to { background-position: 24px 24px; }
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 24px 24px;
+    }
 }
 
 body.tema-natal .botao-natal:hover {
+    color: #ffffff;
     filter: brightness(1.15);
 }
 
 body.tema-natal .botao-natal:active {
     transform: translate(3px, 3px);
-    border-color: #555555 #ffffff #ffffff #555555;
+
+    border-color:
+        #555555
+        #ffffff
+        #ffffff
+        #555555;
+
     box-shadow: none;
 }
 
+body.tema-natal footer {
+    background: linear-gradient(
+        90deg,
+        #e5f5e7,
+        #fff5f5
+    );
+
+    border-top: 4px solid #168a38;
+}
+
+body.tema-natal footer a {
+    color: #b00000;
+}
+
 @media (max-width: 480px) {
+
     body.tema-natal .natal-convite {
         gap: 10px;
+        padding: 10px;
     }
 
     body.tema-natal .natal-new {
@@ -1287,10 +1430,17 @@ body.tema-natal .botao-natal:active {
         font-size: 14px;
         padding: 12px;
     }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
+
+    body.tema-natal .neve-natal {
+        display: none;
+    }
+
     body.tema-natal .botao-natal {
         animation: none;
     }
+
 }
