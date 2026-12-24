@@ -1165,3 +1165,101 @@ body.tema-natal main a {
 body.tema-natal footer {
     border-top-color: #168a38;
 }
+
+
+/* =================================
+   CONVITE DE NATAL
+================================= */
+
+body.tema-natal .natal-convite {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+body.tema-natal .natal-new {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+body.tema-natal .natal-convite-conteudo {
+    text-align: left;
+}
+
+body.tema-natal .natal-convite-conteudo p {
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    margin: 0 0 15px;
+}
+
+/* Botão quadriculado */
+
+body.tema-natal .botao-natal {
+    display: inline-block;
+    padding: 16px 25px;
+    color: #ffffff;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+
+    background-color: #b00000;
+    background-image:
+        conic-gradient(
+            #b00000 25%,
+            #087a35 0% 50%,
+            #b00000 0% 75%,
+            #087a35 0
+        );
+    background-size: 24px 24px;
+
+    border: 3px solid;
+    border-color: #ffffff #555555 #555555 #ffffff;
+    box-shadow: 3px 3px 0 #888888;
+
+    animation: natal-xadrez 1s linear infinite;
+    transition: transform 0.12s, box-shadow 0.12s;
+}
+
+@keyframes natal-xadrez {
+    from { background-position: 0 0; }
+    to { background-position: 24px 24px; }
+}
+
+body.tema-natal .botao-natal:hover {
+    filter: brightness(1.15);
+}
+
+body.tema-natal .botao-natal:active {
+    transform: translate(3px, 3px);
+    border-color: #555555 #ffffff #ffffff #555555;
+    box-shadow: none;
+}
+
+@media (max-width: 480px) {
+    body.tema-natal .natal-convite {
+        gap: 10px;
+    }
+
+    body.tema-natal .natal-new {
+        width: 75px;
+        height: 75px;
+    }
+
+    body.tema-natal .botao-natal {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.tema-natal .botao-natal {
+        animation: none;
+    }
+}
