@@ -1457,33 +1457,14 @@ body.tema-natal footer a {
     text-align: center;
 }
 
-.natal-banner {
-    padding: 35px 20px;
-    margin-bottom: 25px;
-    color: white;
-    text-align: center;
-    background: linear-gradient(
-        135deg,
-        #b50000,
-        #e52b2b,
-        #9c0000
-    );
-    border: 4px ridge #ffd700;
-    box-shadow: 0 0 15px rgba(180, 0, 0, 0.4);
-}
+/* POSTER DE NATAL */
 
-.natal-banner h2 {
-    font-size: 36px;
-    margin: 0 0 12px;
-}
-
-.natal-banner h3 {
-    font-size: 25px;
-    margin: 0 0 15px;
-}
-
-.natal-banner p {
-    color: white;
+.natal-poster {
+    display: block;
+    width: min(100%, 900px);
+    max-height: 380px;
+    object-fit: contain;
+    margin: 20px auto;
 }
 
 .natal-mensagem {
